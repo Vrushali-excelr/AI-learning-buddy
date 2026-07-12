@@ -4,7 +4,8 @@ An AI-powered educational web application that helps students learn any topic in
 
 ## 🚀 Live Demo
 
-🔗 **Live Application:** https://your-live-link.com
+🔗 **Live Application:** https://sprite-unhook-curing.ngrok-free.dev/
+
 
 ## 📌 Features
 
